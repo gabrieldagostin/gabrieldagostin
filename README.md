@@ -66,9 +66,6 @@ The project is being developed with a focus on modular architecture, maintainabl
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="java logo"  />
   <img width="8" />
-  <img src="https://skillicons.dev/icons?i=js" height="50" alt="javascript logo"  />
-  <img width="8" />
-  <img src="https://skillicons.dev/icons?i=ts" height="50" alt="typescript logo"  />
 </div>
 
 ### Backend
@@ -128,6 +125,20 @@ The project is being developed with a focus on modular architecture, maintainabl
 - Automated testing with JUnit, Mockito, and Testcontainers
 - Modular monolith architecture and domain-driven design fundamentals
 - Database design, SQL, and persistence with Spring Data JPA
+
+### Future Learning Goals
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="50" alt="csharp logo"  />
+  <img width="7" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="50" alt="dart logo"  />
+  <img width="7" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="50" alt="flutter logo"  />
+  <img width="7" />
+  <img src="https://cdn.simpleicons.org/apachecassandra/1287B1" height="50" alt="apachecassandra logo"  />
+  <img width="7" />
+  <img src="https://skillicons.dev/icons?i=aws" height="50" alt="amazonwebservices logo"  />
+</div>
 
 ## Contact
 
