@@ -71,20 +71,6 @@ The project is being developed with a focus on modular architecture, maintainabl
   <img src="https://skillicons.dev/icons?i=ts" height="50" alt="typescript logo"  />
 </div>
 
-### Frontend
-
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="react logo"  />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="50" alt="html5 logo"  />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" height="50" alt="css logo"  />
-  <img width="8" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="50" alt="tailwindcss logo"  />
-  <img width="8" />
-  <img src="https://skillicons.dev/icons?i=vite" height="50" alt="vite logo"  />
-</div>
-
 ### Backend
 
 <div data-importer="techs" align="left">
