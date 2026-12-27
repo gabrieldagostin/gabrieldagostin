@@ -106,8 +106,6 @@ The project is being developed with a focus on modular architecture, maintainabl
   <img src="https://cdn.simpleicons.org/docker/2496ED" height="50" alt="docker logo"  />
   <img width="8" />
   <img src="https://cdn.simpleicons.org/nginx/009639" height="50" alt="nginx logo"  />
-  <img width="8" />
-  <img src="https://skillicons.dev/icons?i=electron" height="50" alt="electron logo"  />
 </div>
 
 ### Productivity & Project Management
